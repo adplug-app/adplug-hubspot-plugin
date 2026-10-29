@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "adplug-hubspot": {
+      "type": "http",
+      "url": "https://api.adplug.app/mcp/hubspot"
+    }
+  }
+}

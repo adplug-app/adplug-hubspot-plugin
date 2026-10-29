@@ -1,0 +1,34 @@
+{
+  "name": "adplug-hubspot",
+  "displayName": "AdPlug for HubSpot",
+  "version": "1.0.0",
+  "description": "Safely connect every HubSpot portal you work in to Grok, Grok Bot and Cursor, so your agent can search contacts, companies and deals, run CRM reports and make the changes you approve. On AdPlug's paid plans.",
+  "author": {
+    "name": "AdPlug",
+    "email": "support@adplug.app"
+  },
+  "publisher": "MEANDATA IT SRL",
+  "homepage": "https://adplug.app/integrations/hubspot",
+  "repository": "https://github.com/adplug-app/adplug-hubspot-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "adplug",
+    "hubspot",
+    "crm",
+    "multiple-portals",
+    "agency",
+    "deals",
+    "pipeline",
+    "marketing-attribution",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "crm",
+    "marketing",
+    "sales",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
