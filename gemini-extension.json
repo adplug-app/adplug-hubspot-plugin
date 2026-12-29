@@ -1,0 +1,12 @@
+{
+  "name": "hubspot-by-adplug",
+  "version": "1.0.0",
+  "description": "Search contacts, companies and deals in every HubSpot portal you connect, run CRM reports, see which ads turn into pipeline and make the changes you approve.",
+  "mcpServers": {
+    "adplug-hubspot": {
+      "type": "http",
+      "url": "https://api.adplug.app/mcp/hubspot"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
