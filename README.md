@@ -1,6 +1,6 @@
 # AdPlug for HubSpot, in Grok Bot, Cursor and Gemini CLI
 
-AdPlug is a hosted MCP server that safely connects HubSpot to Grok Bot and Cursor. Connect each HubSpot portal once and one connector reaches all of them, so a consultant or agency can ask about every client's CRM in the same chat.
+AdPlug is a hosted MCP server that safely connects HubSpot to Grok Bot, Cursor and Gemini CLI. Connect each HubSpot portal once and one connector reaches all of them, so a consultant or agency can ask about every client's CRM in the same chat.
 
 The plugin adds one remote MCP server, `https://api.adplug.app/mcp/hubspot`, and nothing else. There's no code, no script and no hook in it.
 
